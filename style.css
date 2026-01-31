@@ -1,0 +1,907 @@
+/* CSS RESET */
+
+html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+    margin:0;
+    padding:0;
+    border:0;
+    outline:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+
+body {
+    line-height:1;
+}
+
+article,aside,details,figcaption,figure,
+footer,header,hgroup,menu,nav,section {
+    display:block;
+}
+
+nav ul {
+    list-style:none;
+}
+
+blockquote, q {
+    quotes:none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content:'';
+    content:none;
+}
+
+a {
+    margin:0;
+    padding:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+    text-decoration:none;
+}
+
+ins {
+    background-color:#ff9;
+    color:#000;
+    text-decoration:none;
+}
+
+mark {
+    background-color:#ff9;
+    color:#000;
+    font-style:italic;
+    font-weight:bold;
+}
+
+del {
+    text-decoration: line-through;
+}
+
+abbr[title], dfn[title] {
+    border-bottom:1px dotted;
+    cursor:help;
+}
+
+table {
+    border-collapse:collapse;
+    border-spacing:0;
+}
+
+hr {
+    display:block;
+    height:1px;
+    border:0;  
+    border-top:1px solid #000;
+    margin:1em 0;
+    padding:0;
+}
+
+input, select {
+    vertical-align:middle;
+}
+
+/*END RESET*/
+
+/*Import Fonts*/
+
+@import url("https://use.typekit.net/ult4syv.css");
+
+/*Global Styles*/
+
+* { box-sizing:border-box; }
+
+body {
+    font-family: "open-sans", sans-serif;
+    background-color: #334051;
+}
+
+p, .white-sect ul {
+    font-family: 'Calibri', sans-serif;
+}
+
+img {
+    max-width:100%;
+}
+
+/*Header Styles*/
+
+header {
+    background-color: #fff;
+}
+
+.logo img {
+    width: 50%;
+    padding: 15px;
+}
+
+/*Nav Styles - Code borrowed from Brad Frost (https://bradfrost.github.io/this-is-responsive/patterns.html) and Erik Terwan (https://codepen.io/terwanerik/pen/EVzeRP), and slightly edited to fit project needs.*/
+
+
+a.menu-link {
+    float: right;
+    display: block;
+    padding: 30px;
+}
+
+/* Adds Code for Pure CSS Hamburger Button */
+
+.menu-link__hamburger {
+    margin: 0 auto;
+    text-align: center;
+    width: 33px;
+    transform: translate(0,0);
+    transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0);
+}
+
+a.menu-link span {
+    display: block;
+    height: 5px;
+    margin-bottom: 5px;
+    position: relative;
+    background: #334051;
+    border-radius: 3px; /* Adjust the rounding of the hamburger here */
+    z-index: 1;
+    transform-origin: 4px 0px;
+    transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
+          background 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
+          opacity 0.55s ease;
+}
+
+a.menu-link span:first-child {
+    transform-origin: 0% 0%;
+}
+
+a.menu-link span:nth-child(3) {
+    transform-origin: 0% 100%;
+}
+
+.menu-link.active .menu-link__hamburger {
+    transform: translate(10px, 0);
+}
+
+.menu-link.active span {
+    opacity: 1;
+    background: #334051;
+    transform: rotate(45deg) translate(-2px, -1px);
+}
+
+.menu-link.active span:nth-child(2) {
+    opacity: 0;
+    transform: rotate(0deg) scale(0.2, 0.2);
+}
+
+.menu-link.active span:nth-child(3){
+    opacity: 1;
+    transform: rotate(-45deg) translate(0, -1px);
+}
+
+nav[role=navigation] {
+  clear: both;
+  -webkit-transition: all 0.3s ease-out;  
+  -moz-transition: all 0.3s ease-out;
+  -ms-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+  transition: all 0.3s ease-out;
+}
+
+.js nav[role=navigation] {
+  overflow: hidden;
+  max-height: 0;
+}
+
+nav[role=navigation].active {
+  max-height:41em; /* Toggle Nav Height */
+}
+
+nav[role=navigation] ul {
+  margin: 0;
+  padding: 0;
+}
+
+nav[role=navigation] li a {
+  display: block;
+  padding: 0.8em;
+  text-decoration: none;
+  background-color: #fff; /* Main Nav link colors */
+  color: #334051;
+  border-bottom: 1px solid #334051;
+}
+
+nav[role=navigation] li a:hover {
+    background-color: #f8a076; /* Hover color */
+    color: #fff;
+    transition:0.5s;    
+}
+
+nav[role=navigation] ul li ul li a {
+    padding-left: 30px;
+    font-size:0.8em;
+}
+
+/*End borrowed CSS*/
+
+/*Styling for Emergency Link*/
+nav[role=navigation] .em a {
+    color: #fff;
+    background-color: red;
+    font-weight: bold;
+}
+
+nav[role=navigation] .em a:hover {
+    color: red;
+    background-color: #fff;
+}
+
+/*Home Page Main Content*/
+
+main {
+    background-color: #fff;
+}
+
+.button {
+    padding: 4% 3% 10% 3%;
+}
+
+.white-sect {
+    text-align: center;
+    padding-bottom: 5%;
+}
+
+.white-sect ul {
+    text-align: left;
+    padding-left: 8%;
+    list-style: none;
+}
+
+.white-sect ul li {
+    padding-bottom: 2%;
+}
+
+.white-sect h1, .white-sect h2, .blue-sect h2 {
+    padding-top: 5%;
+    padding-bottom: 3%;
+}
+
+.white-sect p, .blue-sect p {
+    padding: 3% 8% 6% 8%;
+    text-align: left;
+    line-height: 1.3em;
+}
+
+.white-sect a, .post a, .e-post a {
+    background-color: #f8a076;
+    color: #334051;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.white-sect a:hover, .post a:hover, .e-post a:hover {
+    background-color: #fff;
+    border: 1px solid #334051;
+    color: #f8a076;
+    transition: 0.4s;
+}
+
+.blue-sect, .blue-list {
+    background-color: #b6f9ff; 
+    text-align: center;
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+/*Rabbit Image on Homepage*/
+.himg1 {
+    padding-bottom: 0;
+}
+
+.blue-sect a, .blue-list a {
+    background-color: #0097a7;
+    color: #fff;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.blue-sect a:hover, .blue-list a:hover {
+    background-color: #b6f9ff;
+    color: #0097a7;
+    border: 1px solid #000;
+    transition: 0.4s;
+}
+
+.blue-list ul {
+    list-style-type: none;
+    padding: 20px;
+    text-align: center;
+}
+
+.blue-list ul li {
+    padding: 25px;
+}
+
+/*Text Styles*/
+
+main h1 {
+    text-align: center;
+    padding: 25px 10px 10px 10px;
+    font-size: 1.3em;
+}
+
+main h2 {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+main p {
+    padding: 6%;
+    line-height: 1.3em;
+}
+
+main a {
+    color: #ff4d00;
+}
+
+main a:hover {
+    color: #f8a076;
+}
+
+/*Team Page Styles*/
+
+.bio {
+    border: 2px solid #334051;
+    margin: 4% 3% 6% 3%;
+    border-radius: 12px;
+}
+
+.bio img {
+    border-radius: 12px;
+}
+
+/*Blog/Event Page Styles*/
+
+.post {
+    padding: 20px 20px 10px 20px;
+    border: 2px solid #717c8a;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.post h3 {
+    padding-left: 7px;
+    padding-bottom: 5px;
+    font-size: 1.0em;
+    line-height: 1.3;
+}
+
+.post p {
+    padding-left: 10px;
+    padding-bottom: 30px;
+    font-size: 0.9em;
+}
+
+.post:hover {
+    border: 2px solid #334051;
+}
+
+/*Winter Travels Blog Post*/
+
+.article h1 {
+    padding-bottom: 15px;
+}
+
+.article h3 {
+    padding: 10px;
+    text-align: center;
+}
+
+.article p {
+    padding-bottom: 5px;
+}
+
+.article ol {
+    font-family: 'Calibri', sans-serif;
+    padding: 20px 45px 5px 45px;
+}
+
+.article ol li {
+    padding-bottom: 15px;
+}
+
+/*All Services Page Styles*/
+
+.sect {
+    border-radius: 15px;
+    margin: 0px 40px;
+    padding: 10px 0px;
+}
+
+.sect ul {
+    font-family: 'Calibri', sans-serif;
+    list-style: none;
+}
+
+.sect ul li {
+    padding: 15px;
+}
+  
+.accordion {
+    background-color: #b6f9ff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 20px;
+    transition: 0.4s;
+    width: 100%;
+    margin-bottom: 20px;
+}
+  
+.active1, .accordion:hover {
+    background-color: #83f5ff;
+}
+
+.active1 {
+    margin-bottom: 0px;
+    transition: 0.4s;
+}
+  
+.panel {
+    background-color: #fff;
+    border: 1px solid #b6f9ff;
+    border-radius: 15px;
+    display: none;
+    overflow: hidden;
+    padding: 0px 20px 20px 20px;
+    margin-bottom: 20px;
+}
+
+.panel p {
+    padding-top: 15px;
+    line-height: 1.3em;
+}
+
+/*Contact Page Styles*/
+
+.c-social ul {
+    padding: 0px 0px 15px 0px;
+    margin: 0px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+  
+.c-social ul li {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.c-social ul li a {
+    background-color: #fff;
+}
+  
+.c-social ul li a:hover {
+    opacity: 0.5;
+    background-color: #fff;
+    border: none;
+}
+
+/*Form Page Styles*/
+
+.form a {
+    color: #0097a7;
+    background-color: #fff;
+    padding: 0px;
+    line-height: 1.3em;
+    text-decoration: underline;
+}
+
+.form a:hover {
+    color: #83f5ff;
+    background-color: #fff;
+    padding: 0px;
+    border: none;
+}
+
+/*Emergency Page Styles*/
+
+.e-post {
+    padding: 20px 20px 10px 20px;
+    border: 2px solid #717c8a;
+    margin: 20px 30px;
+    border-radius: 12px;
+}
+
+.e-post h3 {
+    padding-left: 7px;
+    padding-bottom: 5px;
+    font-size: 1.0em;
+    line-height: 1.3;
+}
+
+.e-post p {
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.e-button {
+    padding: 8% 3% 10% 3%;
+}
+
+/*Pet Portal Link Styles*/
+
+.pet-portal {
+    background-color: #334051;
+    text-align: center;
+    padding: 15px;
+}
+
+.pet-portal a {
+    color: #fff;
+}
+
+.pet-portal a:hover {
+    color: #fff;
+    border-bottom: 2px solid #fff;
+    transition: 0.2s;
+}
+
+/*Footer Styles*/
+
+footer {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: #fff;
+}
+
+footer h3 {
+    padding: 15px 30px 5px 30px;
+}
+
+footer p {
+    padding: 5px 30px;
+}
+
+.f-hours, .f-contact {
+    line-height: 1.2em;
+}
+
+.social h3 {
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.social ul {
+    padding: 0px 0px 15px 0px;
+    margin: 0px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+  
+.social ul li {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+  
+.social ul li a:hover {
+    opacity: 0.5;
+}
+
+/*Media Query Tablet/Mid Breakpoints*/
+
+@media screen and (min-width:400px) {
+    .logo img {
+        width: 40%;
+    }
+}
+
+@media screen and (min-width:600px) {
+    .post-cont, .e-post-cont {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+
+    .post a, .e-post a {
+        font-size: 1em;
+    }
+}
+
+/*Media Query Desktop*/
+
+@media screen and (min-width:800px) {
+
+    /*Header Styles*/
+
+    .logo img {
+        width: 20%;
+        padding-bottom: 0px;
+        padding-right: 0px;
+    }
+
+    /*Nav Styles*/
+
+    a.menu-link {
+       display: none;
+    }
+    
+    .js nav[role=navigation] {
+        max-height: none;
+    }
+
+    nav[role=navigation] {
+        float: right;
+        margin-top: 60px;
+        margin-right: 60px;
+    } 
+    
+    nav[role=navigation] ul {
+        display: flex;
+        border: 0;
+        text-align: center;
+    }
+    
+    nav[role=navigation]  li {
+        text-align: center;
+        justify-content: space-evenly;
+    }
+
+    nav[role=navigation] li a {
+        border: 0;
+        padding: 15px 25px;
+    }
+    
+    nav[role=navigation] li {
+        display: block;
+        transition-duration: 0.5s;
+    }
+
+    nav[role=navigation] li:hover {
+        cursor: pointer;
+    }
+
+    nav[role=navigation] ul li ul {
+        visibility: hidden;
+        opacity: 0;
+        text-align:center;
+        position: absolute;
+        transition: all 0.5s ease;
+        display: block;
+        text-align: center;
+        margin-left: 1px;
+    }
+    
+    nav[role=navigation] li ul a{
+        padding:20px 60px 20px 33px;  /*Dropdown size */
+        background: #f8a076; /* Dropdown background color */
+        color: #fff;
+    }
+
+    nav[role=navigation] li ul a:hover {
+        background: #fff; /* Dropdown background hover color */
+        color: #f8a076;
+        border: 1px solid #f8a076;
+    }
+
+    nav[role=navigation] li:hover > ul,
+    nav[role=navigation] li ul:hover {
+        visibility: visible;
+        opacity: 1;
+        display: block;
+    }
+
+    ul li ul li {
+        clear: both;
+        width: 100%;
+    }
+
+    nav[role=navigation] .em a {
+        color: red;
+        background-color: #fff;
+    }
+
+    nav[role=navigation] .em a:hover {
+        color: #fff;
+        background-color: red;
+    }
+
+    /*Main Content Styles*/
+
+    /*Text Styles*/
+
+    main h1, .white-sect h1, .blue-sect h1 {
+        font-size: 2.5em;
+        line-height: 1.3em;
+    }
+
+    .white-sect h2, .blue-sect h2 {
+        font-size: 1.8em;
+    }
+
+    main p, .white-sect p, .blue-sect p {
+        line-height: 1.5em;
+        font-size: 1.1em;
+        padding: 2% 7% 2% 7%;
+    }
+
+    /*Pet Portal Styles*/
+
+    .pet-portal {
+        padding: 30px;
+        font-size: 1.4em;
+        letter-spacing: 0.3em;
+    }
+
+    /*Home Page Styles*/
+
+    .white-sect, .blue-sect {
+        display: flex;
+        padding: 0px 25px 0px 25px;
+    }
+
+    .white-sect img, .blue-sect img {
+        width: 40%;
+        padding: 25px 25px 25px 25px;
+        border-radius: 38px;
+    }
+
+    .blue-list ul {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    /*About Page Styles*/
+
+    .about {
+        display: block;
+        line-height: 1.5em;
+    }
+
+    /*Team Page Styles*/
+
+    .bio {
+        display: flex;
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+
+    .bio img {
+        width: 30%;
+    }
+
+    .smaller-img img {
+        width: 25%;
+    }
+
+    /*Blog, Event, and Emergency Pages Styles*/
+
+    .post-cont, .e-post-cont {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+
+    /*Winter Travels Page Styles*/
+
+    .article {
+        display: flex;
+        padding: 0px 25px 0px 25px;
+    }
+
+    .article img {
+        width: 40%;
+        padding: 25px 25px 25px 25px;
+        border-radius: 38px;
+    }
+
+    .article ol {
+        line-height: 1.5em;
+        font-size: 1.1em;
+        padding: 2% 10% 2% 10%;
+    }
+
+    /*All Services Page Styles*/
+
+    .clearfix{
+        clear:both;
+    }
+
+    .serv1, .serv2 {
+        margin: auto;
+        text-align: center;
+        padding:20px;
+        width:50%;
+    }
+
+    .serv1{
+        float:left;
+    }
+
+    .serv2{
+        float:left;
+    }
+
+    .sml img {
+        width: 40%;
+    }
+
+    /*Boarding Page Styles*/
+
+    .img-row {
+        display: flex;
+        justify-content: space-evenly;
+        padding-bottom: 40px;
+        padding-top: 20px;
+    }
+
+    .img-row img {
+        width: 30%;
+        border-radius: 12px;
+    }
+
+    /*New Clients Page Styles*/
+
+    .blok {
+        display: block;
+        padding-bottom: 15px;
+    }
+
+
+    /*Contact Page Styles*/
+
+    .contact {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hr p, .c-social p {
+        text-align: center;
+    }
+
+    .c-social ul {
+        padding-top: 20px;
+    }
+
+    /*Footer Styles*/
+
+    footer {
+        display: grid;
+        grid-template-columns:1fr 1fr 1fr;
+        justify-content: center;
+        align-items: center;
+        text-align: left;
+        gap: 40px;
+    }
+
+    .f-contact {
+        padding-bottom: 5%;
+        border-right: 1px solid #fff;
+    }
+
+    .f-hours {
+        border-right: 1px solid #fff;
+        padding-bottom: 5%;
+    } 
+
+    .social h3 {
+        padding-bottom: 30px;
+    }
+    
+}

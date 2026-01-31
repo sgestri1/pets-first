@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pets First Team</title>
+    <style>
+      @import url("https://use.typekit.net/ult4syv.css");
+    </style>
+    <meta name="description" content="Page Description Goes Here">
+  </head>
+  <body>
+       <!-- The page content goes here -->
+      <header>
+        <a class="logo" href="index.html">
+          <img src="images/pets-first-resized.png" alt="Pets First Logo">
+        </a>
+        <!--Navigation/hamburger menu code borrowed from Brad Frost (https://bradfrost.github.io/this-is-responsive/patterns.html) and Erik Terwan (https://codepen.io/terwanerik/pen/EVzeRP), and slightly edited to fit project needs.-->
+        <a href="#menu" class="menu-link">
+          <div class="menu-link__hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </a>
+        <nav id="menu" role="navigation">
+          <ul>
+            <li><a href="about.html">About Us</a>
+              <ul>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="blog.html">Our Blog</a></li>
+                <li><a href="events.html">Events</a></li>
+              </ul>  
+            </li>
+            <li><a href="services.html">Services</a>
+              <ul>
+                <li><a href="allservices.html">All Services</a></li>
+                <li><a href="boarding.html">Boarding</a></li>
+                <li><a href="pharmacy.html">Pharmacy</a></li>
+              </ul>  
+            </li>
+            <li><a href="clients.html">New Clients</a></li>
+            <li><a href="forms.html">Forms</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="em"><a href="emergency.html">EMERGENCY</a></li>
+          </ul>
+    </nav>
+    <div class="clearfix"></div>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
+        <script>
+          $(document).ready(function() {
+            $('body').addClass('js');
+            var $menu = $('#menu'),
+              $menulink = $('.menu-link');
+  
+          $menulink.click(function() {
+            $menulink.toggleClass('active');
+            $menu.toggleClass('active');
+            return false;
+          });});
+        </script>
+      </header>
+      <main>
+        <div class="pet-portal">
+          <h2><a href=#>Access Pet Portal</a></h2>
+        </div>
+        <h1>Meet our Pets First Team!</h1>
+        <div>
+          <div class="bio">
+            <img src="images/headshot2.jpg" alt="Headshot of Dr. Brian V. Benjamin">
+            <p><b>Dr. Brian V. Benjamin</b> opened Pets First in June of 2003.  Dr. Benjamin has been a veterinarian in Akron since his graduation from the Cleveland State University of Veterinary Medicine in May of 1992.  Dr. Benjamin has many areas of special interest, including pain relief for pets, emergency/critical care veterinary services, pet dentistry, pet geriatric care, endocrinopathies, the treatment of chronic ear infections for pets and more.  Dr. Benjamin also has a strong relationship with the local veterinarians with specialty practices and utilizes veterinary specialists regularly for input on complex cases.</p>
+          </div>
+          <div class="bio smaller-img">
+            <img src="images/headshot3.jpg" alt="Headshot of Dr. Brian Lokai">
+            <p><b>Dr. Brian Lokai</b> has been affiliated with Pets First since 2011, first as a client, and then by joining the kennel staff at age sixteen. After all these years he still enjoys working here with the animals.  Dr. Lokai graduated from the University of Dayton in 1989 and then graduated from the Ohio State University College of Veterinary Medicine in 1993.  Dr. Lokai enjoys hiking, reading, outdoor activities and spending time with his family.</p>
+          </div>
+          <div class="bio">
+            <img src="images/headshot1.jpg" alt="Headshot of Dr. Savannah Hoying">
+            <p><b>Dr. Savannah Hoying</b> was raised in Lebanon, Ohio. She graduated from The Ohio State University College of Veterinary Medicine in 2010. Following graduation, she worked as an emergency vet in Cincinnati and a volunteer at SICSA in Akron. Her history with Pets First began as a shadow with Dr. Stull in 2005 and continued with Dr. Lokai until she started working at Pets First in 2012. She has a strong interest in internal medicine and ultrasonography, as well as emergency medicine and surgery. She and her husband, Mark, have two sons, Noah and Jude. They enjoy being outdoors, playing sports and spending time with family and friends.</p>
+          </div>
+        </div>
+        <p>Interested in joinning our team? Visit our <a href="#">Pets First LinkedIn profile</a> to learn more!</p>
+      </main>
+      <footer>
+        <div class="f-contact">
+          <h3>Contact Us</h3>
+          <p>Address:<br />858 Portage Drive<br />Kent, OH 44240</p>
+          <p>Phone: 330-672-0300<br />Email: info@petsfirst.com</p>
+        </div>
+        <div class="f-hours">
+          <h3>Hours of Operation</h3>
+          <p>Monday: 7:30am-6pm<br />
+          Tuesday: 7:30am-6pm<br />
+          Wednesday: 7:30am-6pm<br />
+          Thursday: 7:30am-6pm<br />
+          Friday: 7:30am-6pm<br />
+          Satursday: 9am-1pm<br />
+          Sunday: Closed</p>
+        </div>
+        <div class="social">
+          <h3>Follow Us</h3>
+          <ul>    
+            <li>
+              <a class="button--svg" href="https://twitter.com/" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" role="img" aria-labelledby="twitter-icon">
+                <title id="twitter-icon">Twitter</title>
+                <path class="button--svg__border" fill="#fff" d="M23 3c11.028 0 20 8.972 20 20s-8.972 20-20 20S3 34.028 3 23 11.972 3 23 3m0-2C10.85 1 1 10.85 1 23s9.85 22 22 22 22-9.85 22-22S35.15 1 23 1z"/>
+                <path fill="#fff" d="M31.52 17.716c-.627.278-1.302.466-2.008.55.722-.432 1.275-1.116 1.536-1.933-.676.4-1.422.69-2.22.847-.637-.68-1.546-1.103-2.552-1.103-1.93 0-3.494 1.565-3.494 3.495 0 .273.03.54.09.796-2.904-.146-5.48-1.536-7.205-3.653-.3.52-.473 1.12-.473 1.76 0 1.212.617 2.28 1.555 2.908-.576-.017-1.115-.176-1.587-.436v.043c0 1.694 1.205 3.107 2.805 3.427-.295.082-.603.123-.923.123-.225 0-.444-.02-.657-.062.445 1.388 1.736 2.4 3.266 2.425-1.196.94-2.704 1.498-4.34 1.498-.283 0-.562-.013-.835-.046 1.55.99 3.385 1.568 5.36 1.568 6.43 0 9.944-5.323 9.944-9.94 0-.153-.003-.306-.01-.454.684-.492 1.278-1.108 1.745-1.81"/>
+              </svg>
+            </a>
+            </li>
+            <li>
+              <a class="button--svg" href="https://www.instagram.com/" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" role="img" aria-labelledby="instagram-icon">
+               <title id="instagram-icon">Instagram</title>
+               <path class="button--svg__border" fill="#fff" d="M23 3c11.028 0 20 8.972 20 20s-8.972 20-20 20S3 34.028 3 23 11.972 3 23 3m0-2C10.85 1 1 10.85 1 23s9.85 22 22 22 22-9.85 22-22S35.15 1 23 1z"/>
+               <path fill="#fff" d="M29.76 29.03v-7.373h-1.537c.152.48.23.975.23 1.49 0 .958-.243 1.838-.73 2.647-.485.807-1.146 1.447-1.98 1.918-.834.47-1.744.705-2.73.705-1.495 0-2.773-.514-3.835-1.543-1.062-1.027-1.593-2.27-1.593-3.726 0-.517.076-1.013.228-1.49H16.21v7.373c0 .2.065.37.2.5.13.14.296.2.494.2H29.07c.188 0 .352-.06.488-.2s.202-.3.202-.49zm-3.233-6.064c0-.94-.343-1.743-1.03-2.406-.686-.664-1.515-.996-2.486-.996-.96 0-1.78.332-2.47.996-.68.663-1.03 1.466-1.03 2.406 0 .942.35 1.743 1.03 2.407s1.51.996 2.48.996c.975 0 1.8-.34 2.49-1s1.03-1.47 1.03-2.41zm3.233-4.097v-1.88c0-.22-.076-.4-.23-.56-.15-.158-.336-.235-.556-.235h-1.98c-.22 0-.406.08-.558.233-.15.155-.228.34-.228.552v1.876c0 .22.076.404.228.556s.337.23.558.23h1.98c.22 0 .406-.078.557-.23.16-.15.23-.338.23-.558zm1.98-2.37v12.99c0 .61-.22 1.14-.66 1.58-.44.44-.967.66-1.582.66H16.502c-.614 0-1.142-.22-1.582-.66-.44-.44-.66-.97-.66-1.586V16.5c0-.614.22-1.142.66-1.582.44-.44.967-.66 1.582-.66h12.996c.615 0 1.14.22 1.582.66.44.44.66.967.66 1.58z"/>
+              </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+      <link href="style.css" rel="stylesheet" type="text/css" media="screen" /> <!-- Add your stylesheet here, before the closing HTML tag -->
+  </body>
+</html>

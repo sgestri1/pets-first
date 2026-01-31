@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>All Services - Pets First</title>
+    <style>
+      @import url("https://use.typekit.net/ult4syv.css");
+    </style>
+    <meta name="description" content="Page Description Goes Here">
+  </head>
+  <body>
+       <!-- The page content goes here -->
+      <header>
+        <a class="logo" href="index.html">
+          <img src="images/pets-first-resized.png" alt="Pets First Logo">
+        </a>
+        <!--Navigation/hamburger menu code borrowed from Brad Frost (https://bradfrost.github.io/this-is-responsive/patterns.html) and Erik Terwan (https://codepen.io/terwanerik/pen/EVzeRP), and slightly edited to fit project needs.-->
+        <a href="#menu" class="menu-link">
+          <div class="menu-link__hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </a>
+        <nav id="menu" role="navigation">
+          <ul>
+            <li><a href="about.html">About Us</a>
+              <ul>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="blog.html">Our Blog</a></li>
+                <li><a href="events.html">Events</a></li>
+              </ul>  
+            </li>
+            <li><a href="services.html">Services</a>
+              <ul>
+                <li><a href="allservices.html">All Services</a></li>
+                <li><a href="boarding.html">Boarding</a></li>
+                <li><a href="pharmacy.html">Pharmacy</a></li>
+              </ul>  
+            </li>
+            <li><a href="clients.html">New Clients</a></li>
+            <li><a href="forms.html">Forms</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="em"><a href="emergency.html">EMERGENCY</a></li>
+          </ul>
+    </nav>
+    <div class="clearfix"></div>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
+        <script>
+          $(document).ready(function() {
+            $('body').addClass('js');
+            var $menu = $('#menu'),
+              $menulink = $('.menu-link');
+  
+          $menulink.click(function() {
+            $menulink.toggleClass('active');
+            $menu.toggleClass('active');
+            return false;
+          });});
+        </script>
+      </header>
+      <main>
+        <div class="pet-portal">
+          <h2><a href=#>Access Pet Portal</a></h2>
+        </div>
+        <div class="white-sect sml">
+          <img src="images/x-ray.jpg" alt="Vet holding small dog with an x-ray image displayed behind">
+          <div>
+            <h1>All Services Provided at Pets First</h1>
+            <p>The veterinarians and staff at our clinic are ready to provide your pet with cutting edge veterinary medical care. From wellness exams and vaccines to advanced diagnostics and complex surgical procedures, your dog, cat, bird, reptile, or ferret will receive high quality care at our hospital.</p>
+            <p>Below is the full list of our services - click on a topic to learn more.</p>
+          </div>
+        </div>
+        <div class="sect">
+          <div class="serv1">
+            <button class="accordion">Anesthesia</button>
+            <div class="panel"><p>We offer an array of anesthesia protocols for our patients. Anesthesia is administered for medical or surgical purposes and is based on each specific patient. All patients will undergo a pre-anesthetic assessment by one of our veterinarians so the proper protocol is prepared for each case. All patients will also have a baseline screening of blood values, thyroid, urine and/or radiographs based on the procedure and the history of the patient. All cases are monitored by veterinary technicians that are legally credential by the Ohio Veterinary Medical Licensing Board. Any changes are addressed by the DVM and adjusted as directed by the technician on the case.</p></div>
+            <button class="accordion">Behavioral Counseling</button>
+            <div class="panel">
+              <p>While we all wish our precious pets were perfect little citizens, this is not always the case. There are all types of behavior problems, and the solutions can often be challenging. We are here to help, or help you find someone who can help your pet.</p>
+              <p>Examples of types of behavior problems include aggression and anxiety. Our team at Pets First can begin the process of determining and treating, if necessary, if the problem is due to a medical condition or is a psychological or environmental problem. Some behavioral problems cannot be fixed with a shot or a pill, but will require time and effort. We are fortunate in northeast Ohio to have resources with specialized training to help owners help their pets:</p>
+              <ul>
+                <li>The Behavior Clinic - Dr. Elizabeth Feltes</li>
+                <li>Keystone Veterinary Clinic - Dr. Eileen Savier, CVA, CVCH</li>
+                <li>l'Chaim (canine & feline) - Jennifer Mauger, CPDT-KSA</li>
+                <li>All Dogs Go To Kevin - Kevin, CPDT-KA & Kelly, CTC</li>
+                <li>Woof Wise Dog Training - Chris Lantzer, CPDT-KA</li>
+              </ul>
+            </div>
+            <button class="accordion">Boarding</button>
+            <div class="panel"><p>Pets First offers comfortable and affordable boarding services. <a href="boarding.html">View our Boarding page</a> to learn more.</p>
+            </div>
+            <button class="accordion">Dental Care</button>
+            <div class="panel"><p>We believe that dental care is as important for your pet as it is for you.  We have 2 fully equipped dental stations that feature ultrasonic scalers as well as hand scaling of teeth followed by thorough polishing. Every dental procedure receives preanesthetic medication, a comprehensive oral exam, IV catheter, supportive fluids and full anesthetic monitoring by a licensed veterinary technician.</p></div>
+            <button class="accordion">Diagnostic and Therapeutic Services</button>
+            <div class="panel"><p>It is difficult to see your pet in pain or suffering and not know what's wrong. Our team provides state-of-the-art in-house diagnostics to help us learn what's wrong and provide an accurate diagnosis. Our diagnostic equipment includes full digital radiography including dental, ultrasound, echocardiography, and endoscopy.</p>
+              <p>A quicker diagnosis leads to quicker treatment! We do diagnostic testing both in-house and with an outside lab so we can provide results quickly and accurately. We can also easily share the images with specialists or other veterinarians we may consult for more difficult cases.</p>
+            </div>
+            <button class="accordion">Digital Radiology (X-Rays)</button>
+            <div class="panel"><p>We are equipped to take digital radiographs (x-rays) of your pet to aid in our diagnoses of various problems. The veterinary technical staff members are trained in proper positioning and techniques to provide our veterinary team with the best images for diagnostic evaluation.</p>
+              <p>Radiographs can not only detect broken bones, but can also show changes in organs that could indicate masses, heart disease, obstructions, and other medical problems.</p>
+              <p>We also have the capability to take digital dental radiographs. These detect problems with teeth and bone that exist below the gum line and are out of normal visual evaluation.</p>
+            </div>
+            <button class="accordion">Hospice and Euthanasia Services</button>
+            <div class="panel"><p>The Pets First team will be here to guide you through end of life care and the difficult decisions that come with it. We will answer all of your questions about hospice and euthanasia and provide you with resources for this emotional time. We provide both on-site and at-home euthanasia services in order to provide the best care for you and your pet.</p></div>
+          </div>  
+          <div class="serv2">
+            <button class="accordion">In-House Laboratory</button>
+            <div class="panel"><p>Our pets cannot tell us what's wrong, and that's why laboratory tests and diagnostic imaging are so important. But we do more than just offer you state-of-the-art diagnostic tests, we choose the tests that will guide us toward the perfect, tailor-made solution for your pet's needs.
+              Our hospital is equipped with state-of-the-art laboratory equipment, including CBC, biochemistry, blood gasses, urinalysis, coagulation analyzer.
+              </p></div>
+            <button class="accordion">Microchipping</button>
+            <div class="panel"><p>The chance of being reunited with a lost pet increases greatly if they're microchipped. Microchipping can offer reassurance that, if lost, animal shelters and veterinarians can identify your pet. A tiny microchip is placed under the skin between your pet's shoulder blades. The microchip has an identification number on it, which can be read by a scanner. A veterinarian's office or animal shelter can scan the chip to find out who owns the animal.</p></div>
+            <button class="accordion">Nutritional and Dietary Counseling</button>
+            <div class="panel"><p>Pets First Veterinary Clinic believes maintaining proper weight and nutrition will help our patients achieve longer, happier, more pain-free lives. In the United States, it is estimated that roughly 60% of cats and 56% of dogs are overweight or obese and this trend is only increasing. If you have concerns about your pets' weight, the team at Pets First will help put together a weight loss program including adequate nutrition, exercise, and medical interventions (if needed) to help your pet achieve their ideal weight.</p></div>
+            <button class="accordion">Senior Care</button>
+            <div class="panel"><p>Dogs are considered seniors (mature adults) between the ages of 7 and 8 years old, and cats are considered seniors when they are 10 years old. When your pet is considered a mature adult, they will start needing special care. As our pets age, like us they can develop arthritis and this can be painful for your pet to experience and for you to witness. We can prescribe a long term pain management program and monitor your pet for any potential side effects long term medications might cause. We also recommend more frequent wellness exams twice a year to ensure our team is up-to-date on your pet's health and able to monitor them for any issues that may arise. The golden years are some of the best, and our team will be here with you throughout every step of the journey!</p></div>
+            <button class="accordion">Surgery</button>
+            <div class="panel"><p>Here at Pets First we offer a wide array of standard surgical procedures, as well as options for more advanced procedures. We know that surgery is an art and we are proud to offer our clients the time and ability to see our surgical facilities as well as to meet the staff performing the procedures. We are proud of our AAHA certification that holds us to over 40 documented policies and procedures to follow with each surgical case. This ensures safety and thoroughness from start to finish no matter what pet is being cared for or what procedure is being performed here at Pets First.</p>
+              <p>Our surgical procedures are performed by our Doctors of Veterinary Medicine and they include:</p>
+              <ul>
+                <li>Castration (neuter)</li>
+                <li>Ovariohysterectomy (spay)</li>
+                <li>Medical Prophy Procedures (dentistry)</li>
+                <li>Lump removals</li>
+                <li>Other abdominal procedures like Gastropexy (stomach tacking to prevent the deadly condition of GDV)</li>
+              </ul>
+              <p>*We also perform other procedures like bladder stone removal and limb amputations.</p>
+            </div>
+            <button class="accordion">Vaccinations</button>
+            <div class="panel"><p>Vaccinations allow young immune systems to be safely exposed to different diseases and start a memory to fight off any exposure in the future since mom's immunity starts to drop drastically after 6 weeks of age. Dogs and cats alike need vaccinations to protect their body from diseases that we can prevent. We understand that most vaccinations need a series or boosters for the pet to be completely protected, and then follow up re-vaccination every 6 months to 3 years. Again this all depends on the vaccine and lifestyle your pet has.</p>
+              <p>We will ask what type of lifestyle your pet has so our team can make proper recommendations. Some recommendations come from the State and Federal Government. Call us to learn more or schedule a vaccination appointment: 330-672-3000</p>
+            </div>
+            <button class="accordion">Wellness Exams</button>
+            <div class="panel"><p>We recommend annual wellness exams to keep our patients feeling their best! During a wellness exam, we will discuss your pet's medical history and all current concerns. Our doctors will conduct a full-body, head-to-tail exam to get to know your pet and their needs. We will be able to answer all of your questions, address your concerns, and create a wellness plan tailored specifically to your dog or cat.</p></div>
+          </div>
+        </div>
+
+        <div class="clearfix"></div>
+        <p class="copyright">Content borrowed from the <a href="https://wetreatpets.com/blog/" target="_blank">Stow Kent Animal Hospital</a> and the <a href="https://buckeyevetclinic.com/client-resources/news/" target="_blank">Buckeye Veterinary Clinic</a>.</p>
+        <!--The following code that is enclosed in the script tag I borrowed from W3Schools.com in order for the accordion menu to function properly.-->
+        <!-- <script>
+          var acc = document.getElementsByClassName("accordion");
+          var i;
+
+          for (i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+              this.classList.toggle("active1");
+              var panel = this.nextElementSibling;
+              if (panel.style.display === "block") {
+                panel.style.display = "none";
+              }  else {
+                panel.style.display = "block";
+              }
+            });
+          }
+        </script> -->
+        <script src="scripts.js"></script>
+      </main>
+      <footer>
+        <div class="f-contact">
+          <h3>Contact Us</h3>
+          <p>Address:<br />858 Portage Drive<br />Kent, OH 44240</p>
+          <p>Phone: 330-672-0300<br />Email: info@petsfirst.com</p>
+        </div>
+        <div class="f-hours">
+          <h3>Hours of Operation</h3>
+          <p>Monday: 7:30am-6pm<br />
+          Tuesday: 7:30am-6pm<br />
+          Wednesday: 7:30am-6pm<br />
+          Thursday: 7:30am-6pm<br />
+          Friday: 7:30am-6pm<br />
+          Satursday: 9am-1pm<br />
+          Sunday: Closed</p>
+        </div>
+        <div class="social">
+          <h3>Follow Us</h3>
+          <ul>    
+            <li>
+              <a class="button--svg" href="https://twitter.com/" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" role="img" aria-labelledby="twitter-icon">
+                <title id="twitter-icon">Twitter</title>
+                <path class="button--svg__border" fill="#fff" d="M23 3c11.028 0 20 8.972 20 20s-8.972 20-20 20S3 34.028 3 23 11.972 3 23 3m0-2C10.85 1 1 10.85 1 23s9.85 22 22 22 22-9.85 22-22S35.15 1 23 1z"/>
+                <path fill="#fff" d="M31.52 17.716c-.627.278-1.302.466-2.008.55.722-.432 1.275-1.116 1.536-1.933-.676.4-1.422.69-2.22.847-.637-.68-1.546-1.103-2.552-1.103-1.93 0-3.494 1.565-3.494 3.495 0 .273.03.54.09.796-2.904-.146-5.48-1.536-7.205-3.653-.3.52-.473 1.12-.473 1.76 0 1.212.617 2.28 1.555 2.908-.576-.017-1.115-.176-1.587-.436v.043c0 1.694 1.205 3.107 2.805 3.427-.295.082-.603.123-.923.123-.225 0-.444-.02-.657-.062.445 1.388 1.736 2.4 3.266 2.425-1.196.94-2.704 1.498-4.34 1.498-.283 0-.562-.013-.835-.046 1.55.99 3.385 1.568 5.36 1.568 6.43 0 9.944-5.323 9.944-9.94 0-.153-.003-.306-.01-.454.684-.492 1.278-1.108 1.745-1.81"/>
+              </svg>
+            </a>
+            </li>
+            <li>
+              <a class="button--svg" href="https://www.instagram.com/" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" role="img" aria-labelledby="instagram-icon">
+               <title id="instagram-icon">Instagram</title>
+               <path class="button--svg__border" fill="#fff" d="M23 3c11.028 0 20 8.972 20 20s-8.972 20-20 20S3 34.028 3 23 11.972 3 23 3m0-2C10.85 1 1 10.85 1 23s9.85 22 22 22 22-9.85 22-22S35.15 1 23 1z"/>
+               <path fill="#fff" d="M29.76 29.03v-7.373h-1.537c.152.48.23.975.23 1.49 0 .958-.243 1.838-.73 2.647-.485.807-1.146 1.447-1.98 1.918-.834.47-1.744.705-2.73.705-1.495 0-2.773-.514-3.835-1.543-1.062-1.027-1.593-2.27-1.593-3.726 0-.517.076-1.013.228-1.49H16.21v7.373c0 .2.065.37.2.5.13.14.296.2.494.2H29.07c.188 0 .352-.06.488-.2s.202-.3.202-.49zm-3.233-6.064c0-.94-.343-1.743-1.03-2.406-.686-.664-1.515-.996-2.486-.996-.96 0-1.78.332-2.47.996-.68.663-1.03 1.466-1.03 2.406 0 .942.35 1.743 1.03 2.407s1.51.996 2.48.996c.975 0 1.8-.34 2.49-1s1.03-1.47 1.03-2.41zm3.233-4.097v-1.88c0-.22-.076-.4-.23-.56-.15-.158-.336-.235-.556-.235h-1.98c-.22 0-.406.08-.558.233-.15.155-.228.34-.228.552v1.876c0 .22.076.404.228.556s.337.23.558.23h1.98c.22 0 .406-.078.557-.23.16-.15.23-.338.23-.558zm1.98-2.37v12.99c0 .61-.22 1.14-.66 1.58-.44.44-.967.66-1.582.66H16.502c-.614 0-1.142-.22-1.582-.66-.44-.44-.66-.97-.66-1.586V16.5c0-.614.22-1.142.66-1.582.44-.44.967-.66 1.582-.66h12.996c.615 0 1.14.22 1.582.66.44.44.66.967.66 1.58z"/>
+              </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+      <link href="style.css" rel="stylesheet" type="text/css" media="screen" /> <!-- Add your stylesheet here, before the closing HTML tag -->
+  </body>
+</html>
